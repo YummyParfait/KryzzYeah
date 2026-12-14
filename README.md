@@ -1,3 +1,1 @@
-# KryzzYeah
-Commissions are officially open! For more information, contact me on Instagram- Link in my profile.
-![Tablero de Comisiones](C:\Users\maxi_\Downloads\image_e02fd438.jpg)
+<img width="959" height="1045" alt="image" src="https://github.com/user-attachments/assets/15486c6c-ca56-4c8d-8b6e-0e984c9ed08e" />
